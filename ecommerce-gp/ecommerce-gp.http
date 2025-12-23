@@ -1,0 +1,6 @@
+@ecommerce_gp_HostAddress = http://localhost:5020
+
+GET {{ecommerce_gp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
